@@ -10,7 +10,7 @@ name = "omarchy"
 path = "src/main.rs"
 
 [dependencies.windows]
-version = "0.62"
+version = "0.101"
 features = [
     "Win32_Foundation",
     "Win32_Graphics_Direct3D",
